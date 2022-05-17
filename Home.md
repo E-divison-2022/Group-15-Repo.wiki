@@ -4,11 +4,9 @@
 staff incharge :prof. Sanjeev Janawade
 |sr.no| Name| Branch| Address| Hobbies| Photo|
 |------|-----|------|---------|--------|------|
-|1.|Nisarga Hanji |electronics and communication|Rani chennamma nagar Belgaum|cooking and singing|![WhatsApp Image 2022-05-17 at 2 49 31 PM](https://user-images.githubusercontent.com/105476567/168778091-38521b60-1e35-4549-b162-d90b4a181f61.jpeg)
-|2.|Murghendra Akki|Computer science|Sadashiv nagar Belgaum|football,Travelling|
+|1.|Nisarga Hanji |electronics and communication|Rani chennamma nagar Belgaum|Cooking And Singing|
+|2.|Murghendra Akki|Computer science|Sadashiv nagar Belgaum|Football,Travelling|<img src="https://user-images.githubusercontent.com/105476660/168789358-2949e748-5961-4a92-8fff-f54c878cb43b.jpg" width=150 height=200>|
 |3.|Saif Naik|Electronics and electrical|Vidya nagar khanapur|Singing, Football and Gym|![](https://github.com/E-divison-2022/Group-15-Repo/blob/main/resized-image-Promo.jpeg)|
-# PROBLEM STATEMENT
-## Need statement- An agriculturist from Chikkodi wants a machine for an automatic spraying of pesticides in field
 
 
 
