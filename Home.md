@@ -4,6 +4,7 @@
 staff incharge :prof. Sanjeev Janawade
 |sr.no| Name| Branch| Address| Hobbies| Photo|
 |------|-----|------|---------|--------|------|
-|1.|Nisarga Hanji |electronics and communication|Rani chennamma nagar Belgaum|cooking and singing|
+|1.|Nisarga Hanji |electronics and communication|Rani chennamma nagar Belgaum|cooking and singing|![WhatsApp Image 2022-05-17 at 2 49 31 PM](https://user-images.githubusercontent.com/105476567/168778091-38521b60-1e35-4549-b162-d90b4a181f61.jpeg)
+
 
 
