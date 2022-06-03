@@ -13,7 +13,7 @@ An agriculturist from Chikkodi wants a machine for an automatic spraying for pes
 |sr.no|Questions|Answer|Objective/Function/Constraints|
 |-----|---------|------|------------------------------|
 |1.|What are the specifications?|122cm*122cm*200(l*w*h)|Constraint|
-|2.|What should be the weight of the machine?|6kg|Constraint|
+|2.|What should be the weight of the machine?|4kg|Constraint|
 |3.|Do u want it be device operated?|Yes|Objective|
 |4.|Machine should be fixed or portable?|Machine should be portable|Objective|
 |5.|Should machine be automatic or manual?|The machine should be automatic|
