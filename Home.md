@@ -9,6 +9,15 @@
 # Problem definition
 ## Need statement
 An agriculturist from Chikkodi wants a machine for an automatic spraying for pesticide in field.
+# 1.1 Question and answer
+|sr.no|Questions|Answer|Objective/Function/Constraints|
+|-----|---------|------|------------------------------|
+|1.|What are the specifications?|122cm*122cm*200(l*w*h)|
+|2.|What should be the weight of the machine?|6kg|
+|3.|Do u want it be device operated?|Yes|
+|4.|Machine should be fixed or portable?|Machine should be portable|
+|5.|Should machine be automatic or manual
+
 
 
 
