@@ -7,8 +7,10 @@
 |4.|Usage of pesticide level indicator|
 |5.|Automatic turning of vehicle|
 # 2.4 Subsystems identified
-1.Pestiides carrying unit
-2.Detecting and carrying unit
-3.Navigation Unit
+|sr.no|Sub Function|
+|----|-------------|
+|1|Pestiides carrying unit|
+|2|Detecting and carrying unit|
+|3|Navigation Unit|
 
 
