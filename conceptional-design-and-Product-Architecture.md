@@ -1,4 +1,4 @@
-# Establishing functions
+# 2.1 Establishing functions
 |sr.no|Function|
 |-----|--------|
 |1.|Carry the pesticide|
@@ -6,6 +6,14 @@
 |3.|Must navigate in multiple direction|
 |4.|Usage of pesticide level indicator|
 |5.|Automatic turning of vehicle|
+# 2.Function tree
+
+
+# 2.3 Function Clustering
+
+
+
+
 # 2.4 Subsystems identified
 |sr.no|Sub Function|
 |----|-------------|
