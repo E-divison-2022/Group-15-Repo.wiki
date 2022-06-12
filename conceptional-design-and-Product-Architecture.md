@@ -27,9 +27,6 @@
 # 2.6 Conceptional Design
 ### 2.6.1 Concept 1
 
-[
-](https://github.com/E-divison-2022/Group-15-Repo/blob/8d83c4a638a024a4ef2a0e6bcfc757e72a6daf8c/WhatsApp%20Image%202022-06-08%20at%2010.57.14%20AM.jpeg)
-
 ### 2.6.2 Concept 2
 
 ### 2.6.3 Concept 3
