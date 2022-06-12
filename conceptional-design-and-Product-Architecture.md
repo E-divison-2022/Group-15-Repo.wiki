@@ -26,7 +26,7 @@
 
 # 2.6 Conceptional Design
 ### 2.6.1 Concept 1
-![](WhatsApp Image 2022-06-08 at 10.57.14 AM.jpeg)
+
 
 ### 2.6.2 Concept 2
 
