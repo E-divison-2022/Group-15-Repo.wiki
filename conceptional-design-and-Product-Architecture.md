@@ -8,10 +8,12 @@
 |5.|Automatic turning of vehicle|
 # 2.Function tree
 
+<img src=https://user-images.githubusercontent.com/105708346/173292493-ba967aef-aa2c-439c-97f2-a15f7c541a6a.jpeg width=800 height=500>
 
 # 2.3 Function Clustering
 
 
+<img src=https://user-images.githubusercontent.com/105708346/173293494-645fcb02-3353-4500-b864-6ce456dc7e95.jpeg width=800 height=500>
 
 
 # 2.4 Subsystems identified
