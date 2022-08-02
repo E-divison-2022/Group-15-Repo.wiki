@@ -34,8 +34,8 @@
    mass=1.5kg
 ### Total mass
 total mass =2.108 kg
-### torque:
-   T=mass* coefficient of friction*FOS*radius\
+### torque
+   T=mass* coefficient of friction * FOS * radius\
     =1.054 * 0.85 * 1.5 * 4\
     =5.3754
 Therefore,\
