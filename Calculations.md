@@ -35,6 +35,6 @@ total mass =2.7kg
 ### torque
    T=mass* coefficient of friction * FOS * radius\
     =1.35 * 0.85 * 1.5 * 4\
-    =6.05
+    =6.05N-m
 Therefore,\
     dc motor of 30 rpm must be used
