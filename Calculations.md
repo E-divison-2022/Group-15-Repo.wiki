@@ -16,27 +16,25 @@
             = 277.3g
 ### Mass of 2 DC motors
 3.  300 * 2=600g
-### Mass of  2 supports for sprinklers:
+### Mass of support for sprinkler:
  4.Volume=30cm*0.1cm*2cm=6cm\
-   for 2 supports\
-   volume=6*2\
-        =12cm^3\
-  mass=1.15*12=13.8g
-### Mass of 2 servo motors:
-   9gm*2=18g
+        =6cm^3\
+  mass=1.15 * 6 = 6.9g
+### Mass of servo motor:
+   mass=13 grams
 ### Mass of container:
  Volume=14cm * 10.5cm * 0.1cm\
        =14.7cm^3\
  therefore,
-     mass=14.7*0.92\
-        =13.52
+     mass=14.7 * 0.92\
+        =13.52g
 ### mass of pesticide
    mass=1.5kg
 ### Total mass
-total mass =2.108 kg
+total mass =2.7kg
 ### torque
    T=mass* coefficient of friction * FOS * radius\
-    =1.054 * 0.85 * 1.5 * 4\
-    =5.3754
+    =1.35 * 0.85 * 1.5 * 4\
+    =6.05
 Therefore,\
     dc motor of 30 rpm must be used
