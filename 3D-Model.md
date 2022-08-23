@@ -1,1 +1,1 @@
-![](https://github.com/E-divison-2022/Group-15-Repo/blob/main/3D%20model.jpeg)
+![](https://github.com/E-divison-2022/Group-15-Repo/blob/main/%233D.jpeg)
