@@ -38,3 +38,16 @@ total mass =2.7kg
     =6.05N-m
 Therefore,\
     dc motor of 30 rpm must be used
+### ADAPTOR CALCULATION
+1.Adaptor selection for DC motor\
+1 motor ->12v->300mA\
+2 motor->12v->600mA\
+FOS=1.2\
+600*1.2=720mA\
+12v,1A DC adaptor
+
+2.Adaptor selection for servo motor\
+motor->5v->600mA\
+FOS->1.5\
+600*1.5=900mA\
+5v,1A adaptor
